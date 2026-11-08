@@ -1,65 +1,16 @@
 import { PageIntro } from "@/components/ui";
 import { business } from "@/lib/business";
 import { pageMetadata } from "@/lib/site";
-export const metadata = pageMetadata(
-  "Politique de confidentialité",
-  "Fonctionnement du formulaire de préparation et des liens de contact ALBI RENO.",
-  "/politique-confidentialite",
-  true,
-);
-export default function Privacy() {
-  return (
-    <>
-      <PageIntro
-        eyebrow="Vos informations"
-        title="Politique de confidentialité"
-        text="Cette page décrit la préparation de votre demande et les moyens de contact disponibles. L’envoi automatique par e-mail est désactivé."
-      />
-      <article className="container legal-copy section">
-        <h2>Préparation d’une demande</h2>
-        <p>
-          Le formulaire transmet vos coordonnées, votre message et les éventuelles photos au serveur du site pour validation. Il ne redirige pas vers WhatsApp. Tant que le service e-mail n’est pas configuré et activé, le serveur refuse l’envoi et affiche une erreur ; aucune confirmation d’envoi n’est donnée. Les données saisies restent dans la page pour vous permettre de réessayer.
-        </p>
-        <h2>Estimation d’installation</h2><p>Le calcul est effectué dans votre navigateur. Si vous choisissez d’ajouter votre estimation à une demande, les quantités et options sont transmises au formulaire dans un fragment du lien, sans coordonnées ni fichier. Ce fragment est retiré de l’adresse après lecture et le récapitulatif reste dans la page. Il est inclus dans votre demande via le formulaire. L’action distincte de partage WhatsApp prépare un brouillon que vous vérifiez et envoyez vous-même.</p>
-        <p>La sélection du calculateur peut aussi être transmise dans un fragment du lien lorsque vous changez de langue, puis retirée de l’adresse. Aucune coordonnée n’y est incluse.</p>
-        <p>Les quantités et mesures du calculateur sont conservées dans la session de votre onglet pour retrouver votre estimation après un retour ou un rechargement. Aucune coordonnée, photo ou donnée du formulaire n’y est enregistrée. Vous pouvez réinitialiser l’estimation à tout moment.</p>
-        <h2>Contact direct</h2>
-        <p>
-          Les liens de contact par téléphone et par e-mail ouvrent l’application choisie sur
-          votre appareil. Les échanges sont ensuite traités par les services que
-          vous utilisez. Ces options sont indépendantes du formulaire. Si vous choisissez WhatsApp, le texte du lien est transmis à ce service à son ouverture ; vous décidez ensuite de l’envoyer.
-        </p>
-        <h2>Envoi automatique futur</h2>
-        <p>
-          L’activation de l’envoi par e-mail nécessite de configurer et de vérifier
-          les prestataires d’envoi et de protection anti-spam. Les photos facultatives sont préparées dans la mémoire de la page, puis transmises uniquement lorsque vous soumettez le formulaire. En cas d’envoi activé, les images sont validées et réencodées avant d’être jointes au message. Aucune galerie publique ni base de fichiers n’est créée. La conservation dans la messagerie et chez le
-          prestataire devra être définie. Les finalités, bases légales,
-          destinataires, durées de conservation, transferts éventuels et
-          modalités d’exercice des droits seront précisés avant cette activation
-          publique.
-        </p>
-        <h2>Hébergement et données techniques</h2>
-        <p>
-          Le site est hébergé par Vercel. Son affichage et sa sécurité impliquent
-          le traitement de données techniques par cet hébergeur, distinctes des
-          informations que vous saisissez pour préparer votre demande.
-          Vous pouvez consulter la{" "}
-          <a href="https://vercel.com/legal/privacy-notice">
-            notice de confidentialité de Vercel
-          </a>.
-        </p>
-        <h2>Mesure d’audience</h2>
-        <p>
-          Aucun outil publicitaire ou de mesure d’audience n’est installé dans
-          cette version. Des événements techniques sont préparés dans la page pour distinguer un clic de contact, l’ouverture de WhatsApp et une demande acceptée par le service d’envoi, si celui-ci est activé ultérieurement. Ils ne contiennent ni nom, ni coordonnées, ni texte du projet ; ils ne sont ni enregistrés ni envoyés à un service de mesure. Toute activation d’un outil externe nécessitera une mise à jour de ces informations et du dispositif de consentement approprié. Les polices et photographies sont servies par le site.
-        </p>
-        <h2>Contact</h2>
-        <p>
-          Pour toute question sur vos données ou pour exercer vos droits auprès
-          de Mohamad Albi :{" "}
-          <a href={`mailto:${business.email}`}>{business.email}</a>.
-        </p>
-      </article>
-    </>
-  );
-}
+export const metadata = pageMetadata("Politique de confidentialité", "Traitement des demandes, protection anti-spam et droits sur vos données personnelles.", "/politique-confidentialite", true);
+export default function Privacy() { return <><PageIntro eyebrow="Vos informations" title="Politique de confidentialité" text={"Cette politique décrit le formulaire de contact actif, le traitement des demandes et vos droits."} /><article className="container legal-copy section"><h2>Responsable du traitement</h2><p>Mohamad Albi, entrepreneur individuel exerçant sous le nom ALBI RENO, est responsable des données utilisées pour répondre à vos demandes. Adresse professionnelle :</p><p><bdi dir="ltr">{business.professionalAddress}</bdi></p>
+<h2>Formulaire de contact et finalités</h2><p>Le formulaire recueille votre nom, au moins un moyen de contact (e-mail ou téléphone), votre message et, si vous le souhaitez, jusqu’à trois photos et le détail de votre estimation. Ces informations servent à répondre à votre demande et à étudier votre projet. Les champs obligatoires sont signalés ; sans eux, la demande ne peut pas être traitée. Évitez les documents personnels et les visages dans les photos.</p>
+<h2>Bases légales</h2><p>Le traitement de votre demande repose sur les mesures précontractuelles prises à votre initiative. La protection du site contre les abus repose sur l’intérêt légitime de sécuriser le service. La case du formulaire confirme la lecture de cette politique ; elle ne vaut pas consentement à recevoir de la publicité. Aucune décision produisant des effets juridiques n’est prise automatiquement.</p>
+<h2>Envoi et destinataires</h2><p>À la soumission, le serveur hébergé par Vercel valide les données et vérifie le jeton anti-spam auprès de Cloudflare Turnstile. Resend assure ensuite l’envoi vers albireno@icloud.com, boîte de réception hébergée par Apple iCloud. Mohamad Albi reçoit et traite la demande. Les photos sont contrôlées et réencodées avant d’être jointes ; elles ne sont pas publiées. Le site ne crée pas de base de fichiers ni de galerie avec vos envois. Un message de succès signifie que le service d’envoi a accepté la demande, sans garantir son arrivée immédiate en boîte de réception.</p>
+<h2>Protection anti-spam et données techniques</h2><p>Vercel traite les données techniques nécessaires à l’hébergement et à la sécurité. Cloudflare Turnstile analyse notamment des informations liées à l’adresse IP, au navigateur et à l’appareil pour distinguer les usages légitimes des abus. Le contenu de votre projet n’est pas envoyé à Turnstile par le code du formulaire. Ces services techniques sont distincts des moyens de contact direct.</p>
+<h2>Estimateur et stockage dans le navigateur</h2><p>Le calcul est effectué dans votre navigateur. Seules les quantités et mesures sont conservées dans la session de l’onglet ; aucune coordonnée ni photo du formulaire n’y est enregistrée. Vous pouvez réinitialiser votre estimation. Le transfert vers le formulaire ou une autre langue utilise un fragment de lien retiré après lecture. Le détail est transmis à ALBI RENO uniquement si vous soumettez votre demande. Le partage WhatsApp prépare un message que vous choisissez d’envoyer.</p>
+<h2>Contact direct et formulaires Meta</h2><p>Les liens téléphone, e-mail et WhatsApp ouvrent le service choisi. Les formulaires AlbiReno sur Facebook et Instagram sont configurés, mais la campagne n’est pas publiée et ne collecte pas encore de demandes. Lorsqu’elle sera activée, les coordonnées et réponses que vous soumettrez à Meta seront transmises à AlbiReno pour vous recontacter au sujet du projet. Ce parcours est distinct du formulaire du site ; aucun connecteur Meta ni pixel publicitaire n’est installé dans cette version. Une demande de contact n’autorise pas à elle seule une inscription à des communications promotionnelles.</p>
+<h2>Conservation</h2><p>Pour les demandes qui ne deviennent pas des relations clients, les coordonnées, échanges, estimations et pièces jointes sont supprimés ou anonymisés au plus tard trois ans après le dernier contact émanant de la personne. Cette limite s’applique au formulaire du site, aux formulaires Meta et aux autres canaux de demande. Un examen régulier des dossiers permet d’appliquer cette suppression ; elle n’est pas automatisée par le site. Une conservation distincte peut être nécessaire pour respecter une obligation légale ou défendre un droit. Les copies et journaux techniques des prestataires suivent leurs propres règles. Le stockage du calculateur prend fin avec la session de l’onglet ou sa réinitialisation.</p>
+<h2>Prestataires et transferts internationaux</h2><p>Les prestataires peuvent traiter des données hors de l’Espace économique européen, notamment aux États-Unis. Leurs documents de protection des données décrivent les garanties applicables, dont les clauses contractuelles types ou les décisions d’adéquation selon le cas. Les lieux et durées de traitement dépendent du service et de sa configuration. Consultez les informations des prestataires ci-dessous.</p>
+<p><a href="https://vercel.com/legal/privacy-notice">Vercel</a> · <a href="https://resend.com/legal/dpa">Resend</a> · <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</a> · <a href="https://www.apple.com/legal/privacy/">Apple iCloud</a> · <a href="https://www.facebook.com/privacy/policy/">Meta</a> · <a href="https://www.cnil.fr/fr/plaintes">CNIL</a></p>
+<h2>Vos droits</h2><p>Vous pouvez demander l’accès, la rectification, l’effacement ou la limitation du traitement de vos données, ainsi que leur portabilité lorsque les conditions sont réunies. Vous pouvez vous opposer aux traitements fondés sur l’intérêt légitime et retirer tout consentement distinct, sans effet rétroactif. Pour exercer vos droits, contactez albireno@icloud.com. Une réponse est apportée en principe dans un délai d’un mois, sous réserve des prolongations prévues par le RGPD. Vous pouvez également adresser une réclamation à la CNIL.</p>
+<h2>Mesure d’audience</h2><p>Aucun outil publicitaire ou de mesure d’audience externe n’est installé dans cette version. Les événements de contact préparés dans la page ne contiennent ni coordonnées ni texte du projet et ne sont pas transmis à un service de mesure. Les polices et images sont servies par le site.</p></article></>; }

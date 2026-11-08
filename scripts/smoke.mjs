@@ -108,8 +108,8 @@ assert.equal((await post({ ...payload, website: "spam" })).status, 400);
 assert.equal((await post("x".repeat(3_000_001))).status, 413);
 assert.equal(
   (await post(payload)).status,
-  503,
-  "unconfigured delivery must not claim success",
+  process.env.EXPECT_MAIL_READY === "true" ? 400 : 503,
+  "missing anti-spam token or unconfigured delivery must never claim success",
 );
 console.log(
   `PASS: ${paths.length} pages, ${links.size} internal targets, ${assets.length} assets, AVIF negotiation, ${expectIndexable ? "approved indexing" : "preview noindex"}, 404, social image, and API validation/fail-closed checks.`,

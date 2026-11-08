@@ -16,3 +16,10 @@ export function t(text:string,locale:Locale):string{
 }
 export function localeMoney(value:number,locale:Locale){return new Intl.NumberFormat(locale==='en'?'en-GB':locale==='ar'?'ar-FR':'fr-FR',{style:'currency',currency:'EUR'}).format(value);}
 export function measurementNumber(text:string){return Number(text.trim().replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776)).replace(/[٫,]/g,'.'));}
+
+/** Localize only the fixed public WhatsApp greeting; never rewrite customer drafts. */
+export function localizedHref(href:string,locale:Locale){
+ const greeting='Bonjour, je souhaite vous parler de mon projet de cuisine.';
+ try{const url=new URL(href);if(url.origin==='https://wa.me'&&url.pathname==='/33763734372'&&url.searchParams.get('text')===greeting){url.searchParams.set('text',t(greeting,locale));return url.href;}}catch{}
+ return localePath(href,locale);
+}

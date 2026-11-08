@@ -35,7 +35,7 @@ export default function Legal() {
         </p>
         <h2>Activité</h2>
         <p>
-          Selon les informations communiquées par l’exploitant, l’ajout de l’activité cuisine est en attente de signature INPI et de validation administrative. Son immatriculation pour ces activités n’est pas confirmée.
+          Le répertoire public SIRENE indique un établissement actif sous le SIRET mentionné ci-dessus, avec le code d’activité principale 62.01Z. Ce code ne permet pas de confirmer l’enregistrement des activités cuisine. Le périmètre des activités déclarées, les qualifications et les assurances nécessaires restent à vérifier avant toute prestation payante.
           Aucune qualification professionnelle ni couverture d’assurance pour
           ces activités n’est revendiquée sur ce site.
         </p>
