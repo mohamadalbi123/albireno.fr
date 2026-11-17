@@ -36,7 +36,7 @@ export const isIndexable = canIndexSite({
 export const isPreview = !isIndexable;
 // Keep the form recipient aligned with the public contact details.
 export const contactEmail = business.email;
-export const contactPhone = process.env.BUSINESS_PHONE || business.phone;
+export const contactPhone = business.phone;
 // Explicit contact-form enablement plus all required technical credentials.
 // Commercial launch/insurance flags do not authorise or block a non-binding enquiry.
 export const mailReady = canSendContact({enabled:process.env.CONTACT_FORM_ENABLED,from:process.env.CONTACT_FROM_EMAIL,resendKey:process.env.RESEND_API_KEY,turnstileSecret:process.env.TURNSTILE_SECRET_KEY,siteKey:process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY,hosts:process.env.TURNSTILE_HOSTNAMES});

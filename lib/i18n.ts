@@ -1,3 +1,4 @@
+import {publicContact} from './public-contact.mjs';
 import { translations } from './translations.ts';
 export type Locale='fr'|'en'|'ar';
 export const locales:Locale[]=['fr','en','ar'];
@@ -20,6 +21,6 @@ export function measurementNumber(text:string){return Number(text.trim().replace
 /** Localize only the fixed public WhatsApp greeting; never rewrite customer drafts. */
 export function localizedHref(href:string,locale:Locale){
  const greeting='Bonjour, je souhaite vous parler de mon projet de cuisine.';
- try{const url=new URL(href);if(url.origin==='https://wa.me'&&url.pathname==='/33763734372'&&url.searchParams.get('text')===greeting){url.searchParams.set('text',t(greeting,locale));return url.href;}}catch{}
+ try{const url=new URL(href);if(url.origin==='https://wa.me'&&url.pathname==='/'+publicContact.whatsappNumber&&url.searchParams.get('text')===greeting){url.searchParams.set('text',t(greeting,locale));return url.href;}}catch{}
  return localePath(href,locale);
 }

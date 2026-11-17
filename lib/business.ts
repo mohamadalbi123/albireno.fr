@@ -10,7 +10,7 @@ export const business = {
   phone: publicContact.phone,
   email: publicContact.email,
   whatsappNumber: publicContact.whatsappNumber,
-  whatsappDisplay: "+33 7 63 73 43 72",
+  whatsappDisplay: publicContact.phone,
   areas: ["La Rochelle", "Charente-Maritime"],
   legalName: "Mohamad Albi",
   // Professional/domiciliation address explicitly confirmed for publication by the owner, 7 November 2026.
