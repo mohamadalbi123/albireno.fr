@@ -1,5 +1,7 @@
 /** English/Arabic copy; canonical business facts and rates are preserved. */
 export const translations:Record<string,readonly [string,string]>={
+  "Notre approche ↗": ["Our approach ↗", "نهجنا ↗"],
+  "Découvrir les réalisations ↗": ["Explore our projects ↗", "استكشف المشاريع ↗"],
   "Aller au contenu": [
     "Skip to content",
     "انتقل إلى المحتوى"
@@ -692,7 +694,7 @@ export const translations:Record<string,readonly [string,string]>={
     "Inspiration: stone island with stools and pendant lights",
     "صورة إلهامية لجزيرة حجرية مع مقاعد وإضاءة معلقة"
   ],
-  "Installation et pose de cuisines à La Rochelle": [
+  "Pose de cuisine à La Rochelle – Montage et installation": [
     "Kitchen fitting and installation in La Rochelle",
     "تجميع المطابخ وتركيبها في لاروشيل"
   ],

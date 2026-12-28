@@ -18,7 +18,7 @@ export async function generateMetadata({
 }) {
   const { service } = await params;
   const item = services.find((s) => s.slug === service);
-  return item ? pageMetadata(item.seoTitle, item.seoDescription, `/${item.slug}`, !item.confirmed) : {};
+  return item ? pageMetadata(item.seoTitle, item.seoDescription, `/${item.slug}`, !item.indexable) : {};
 }
 export default async function ServicePage({
   params,
@@ -90,7 +90,10 @@ export default async function ServicePage({
       <section className="container related-services">
         <Eyebrow>Deux accompagnements complémentaires</Eyebrow>
         <h2>Pour aller plus loin</h2>
-        <ul>{services.filter((item) => item.id !== s.id).map((item) => <li key={item.id}><Link href={`/${item.slug}`}>{item.title} ↗</Link></li>)}</ul>
+        <ul>
+          <li><Link href="/notre-approche">Notre approche ↗</Link></li>
+          <li><Link href="/realisations">Découvrir les réalisations ↗</Link></li>
+          {services.filter((item) => item.id !== s.id).map((item) => <li key={item.id}><Link href={`/${item.slug}`}>{item.title} ↗</Link></li>)}</ul>
       </section>
       <ContactCTA />
     </>

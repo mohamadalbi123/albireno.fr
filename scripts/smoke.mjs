@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 const origin = process.env.TEST_BASE_URL || "http://127.0.0.1:3000";
 const expectIndexable = process.env.EXPECT_INDEXABLE === "true";
-const indexablePaths = new Set(["/", "/realisations", "/realisations/cuisine-optimisee", "/notre-approche", "/contact"]);
+const indexablePaths = new Set(["/", "/installation-cuisine-la-rochelle", "/conception-cuisine-3d", "/realisations", "/realisations/cuisine-optimisee", "/notre-approche", "/contact"]);
 const paths = [
   "/",
   "/installation-cuisine-la-rochelle",

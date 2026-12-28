@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PageIntro, ContactCTA, Eyebrow } from "@/components/ui";
 import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata(
@@ -32,6 +33,7 @@ export default function Approach() {
             gêne et à concentrer l’effort sur les changements utiles. Une petite
             cuisine mérite autant de réflexion qu’une grande.
           </p>
+          <Link className="text-link" href="/realisations/cuisine-optimisee">Explorer le projet de cuisine ↗</Link>
         </div>
         <div className="approach-values">
           <h3>Analyser avant de proposer</h3>
